@@ -1,0 +1,3 @@
+{"compile": ["generate"], "package": ["compile"], "generate": []}
+{"a": [], "b": ["a"]}
+{}
